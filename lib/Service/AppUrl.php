@@ -11,6 +11,7 @@ namespace OCA\AskAnina\Service;
 
 use OCA\AskAnina\AppInfo\Application;
 use OCP\IAppConfig;
+use OCP\IConfig;
 
 /**
  * Where the AskAnina web app's frame page is (e.g. https://app.askanina.com/embed.html). Never written
@@ -21,7 +22,7 @@ use OCP\IAppConfig;
 class AppUrl {
     public const CONFIG_KEY = 'frame_url';
 
-    public function __construct(private IAppConfig $config) {
+    public function __construct(private IAppConfig $config, private IConfig $system) {
     }
 
     /** The frame page's address, or null when neither the admin's nor the build's is valid. */
@@ -46,7 +47,8 @@ class AppUrl {
         if ($url === null) {
             return null;
         }
-        return $url . '?shell=nextcloud&nc=' . rawurlencode($checkUrl) . $hash;
+        $key = $this->installKey();
+        return $url . '?shell=nextcloud&nc=' . rawurlencode($checkUrl) . ($key !== null ? '&ncid=' . $key : '') . $hash;
     }
 
     /** A clean address, or null: https (http only for localhost), a host, no credentials, query or fragment. */
@@ -80,5 +82,20 @@ class AppUrl {
         $parts = parse_url($url);
         $port = isset($parts['port']) ? ':' . (int) $parts['port'] : '';
         return strtolower((string) $parts['scheme']) . '://' . strtolower((string) $parts['host']) . $port;
+    }
+
+    /**
+     * This Nextcloud's key for "still installed" (owner 2026-12-02): a one-way hash of its instance id, the same for
+     * the frame (it passes it once) and the daily background job (StillInstalled). Null without an instance id.
+     */
+    public function installKey(): ?string {
+        $id = $this->system->getSystemValueString('instanceid', '');
+        return $id === '' ? null : hash('sha256', 'askanina-nextcloud:' . $id);
+    }
+
+    /** Where the daily "still installed" goes: the AskAnina service (appinfo/shell.json `aliveUrl`, https only). */
+    public function aliveUrl(): ?string {
+        $build = json_decode((string) @file_get_contents(__DIR__ . '/../../appinfo/shell.json'), true);
+        return is_array($build) && is_string($build['aliveUrl'] ?? null) ? self::clean($build['aliveUrl']) : null;
     }
 }

@@ -1,3 +1,4 @@
 {
+  "aliveUrl": "https://askanina.com/v3/nextcloud/alive",
   "frameUrl": "https://app.askanina.com/embed.html"
 }

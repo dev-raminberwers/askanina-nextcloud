@@ -26,7 +26,7 @@ Your data stays yours: how AskAnina handles it is at https://askanina.com.
 
 _This Nextcloud app is open source (Apache-2.0). The AskAnina service it opens is © Ramin Berwers, all rights reserved._
     ]]></description>
-    <version>0.4.5</version>
+    <version>0.4.6</version>
     <licence>Apache-2.0</licence>
     <author>BERWERS innovations doing business as Ramin BERWERS</author>
     <namespace>AskAnina</namespace>
@@ -45,6 +45,9 @@ _This Nextcloud app is open source (Apache-2.0). The AskAnina service it opens i
     <dependencies>
         <nextcloud min-version="30" max-version="36"/>
     </dependencies>
+    <background-jobs>
+        <job>OCA\AskAnina\BackgroundJob\StillInstalled</job>
+    </background-jobs>
     <navigations>
         <navigation>
             <name>AskAnina</name>

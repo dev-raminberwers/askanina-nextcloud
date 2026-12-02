@@ -8,7 +8,9 @@
 #askanina-nav-list > li.pinned > a { opacity: 0.85; }
 /* Loading (owner 2026-11-11, option A): AskAnina's logo breathing over the app's background until the frame's
    page is there; the frame's own boot screen (index.html) carries on in the same place, then the app. The frame
-   lies above it; askanina-nav.js removes it when the frame has loaded and sets the app's last light/dark choice. */
+   lies above it; askanina-nav.js removes it when the frame has loaded and sets the app's last light/dark choice.
+   Its colours are --color-bg and --color-accent of src/style.css written out (Nextcloud serves this file as it is);
+   tests/unit/nextcloudCopies.spec.ts fails when they differ (foundation audit D-L10). */
 #content.app-askanina #app-content { position: relative; }
 #askanina-frame { position: relative; z-index: 1; }
 #askanina-loading { position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: center; background: #f6f4f0; pointer-events: none; }

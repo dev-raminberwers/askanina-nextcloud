@@ -15,6 +15,12 @@ Nextcloud's left menu and an "AskAnina Today" widget on the Dashboard.
 * Sign in inside the frame with your AskAnina account. To the AskAnina service the frame is a
   device of its own, as a browser is.
 
+## Still installed
+
+Once a day (Nextcloud's background jobs) the app tells the AskAnina service that it is still installed, sending only a
+one-way hash of this Nextcloud's instance id: no user, no name, no address. The frame passes the same hash once, so
+the AskAnina devices in this Nextcloud count as installed while the app is.
+
 ## Settings (admins, optional)
 
 The frame's address comes with the app. To point it elsewhere (for example a test address):

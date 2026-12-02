@@ -4,6 +4,13 @@ All notable changes to the AskAnina Nextcloud app are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.4.6 - 2026-12-02
+
+### Added
+- Once a day, while the app is installed, it tells the AskAnina service "still installed here", with only a one-way
+  hash of this Nextcloud's instance id (no user, no name, no address). A Nextcloud that removed the app then no longer
+  counts as using AskAnina.
+
 ## 0.4.5 - 2026-11-19
 
 ### Changed
