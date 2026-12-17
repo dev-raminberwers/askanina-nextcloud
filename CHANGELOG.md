@@ -4,6 +4,13 @@ All notable changes to the AskAnina Nextcloud app are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.4.7 - 2026-12-17
+
+### Fixed
+- The 0.4.6 release package contained a hidden macOS metadata file (`._askanina`) alongside the app
+  folder, which made Nextcloud reject the update with "Extracted app askanina has more than 1
+  folder". This release's package is built with that metadata stripped out.
+
 ## 0.4.6 - 2026-12-02
 
 ### Added
