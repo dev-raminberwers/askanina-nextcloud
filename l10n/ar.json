@@ -1,0 +1,17 @@
+{
+    "translations": {
+        "AskAnina Today": "AskAnina اليوم",
+        "AskAnina: which calendars": "AskAnina: أي التقاويم",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "تظهر التقاويم التي تحددها هنا في AskAnina داخل Nextcloud. يقرؤها متصفحك؛ ولا تُرسل عناوين المواعيد إلى خادم AskAnina، إلا إذا اخترت أنت إرسال أحدها. لحساب أوقات المغادرة، يُرسل عنوان منزلك وأماكن مواعيدك وأوقاتها.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "عند تفعيل المربع أدناه، يحصل AskAnina أيضًا على وقت البداية والنهاية ومكان كل موعد له مكان خلال الأيام الأربعة عشر القادمة، بمعرّف لا يمكن التعرف عليه، ليخبرك متى تغادر. لا تُرسل العناوين ولا الحضور ولا الملاحظات.",
+        "Send my appointments to AskAnina": "إرسال مواعيدي إلى AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "لم يتم الربط بعد: افتح AskAnina من القائمة أعلاه وسجّل الدخول. لا يُرسل شيء قبل ذلك.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "تعذّر الوصول إلى AskAnina. تُحذف المواعيد التي استلمها سابقًا من خادمه خلال 25 ساعة.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "تعذّرت قراءة التقويم \"%s\". لن يُرسل شيء حتى تمكن قراءته مجددًا.",
+        "Last successful synchronisation: never": "آخر مزامنة ناجحة: أبدًا",
+        "Last successful synchronisation: %s": "آخر مزامنة ناجحة: %s",
+        "Appointments skipped at the last synchronisation: %s": "المواعيد التي تم تخطيها في آخر مزامنة: %s",
+        "Saved.": "تم الحفظ."
+    },
+    "pluralForm": "nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);"
+}

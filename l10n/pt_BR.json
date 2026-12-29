@@ -1,1 +1,17 @@
-{ "translations": { "AskAnina Today": "AskAnina Hoje" }, "pluralForm": "nplurals=2; plural=(n != 1);" }
+{
+    "translations": {
+        "AskAnina Today": "AskAnina Hoje",
+        "AskAnina: which calendars": "AskAnina: quais calendários",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "Os calendários que você marcar aqui aparecem no AskAnina dentro do Nextcloud. É o seu navegador que os lê; os títulos dos compromissos não são enviados ao servidor do AskAnina, a menos que você escolha enviar um. Para os horários de saída são enviados o seu endereço e os locais e horários dos seus compromissos.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "Com a caixa abaixo marcada, o AskAnina também recebe o início, o fim e o local de cada compromisso com local nos próximos 14 dias, com um ID embaralhado, para avisar quando sair. Títulos, participantes e notas não são enviados.",
+        "Send my appointments to AskAnina": "Enviar meus compromissos ao AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "Ainda não vinculado: abra o AskAnina no menu acima e entre. Até lá nada é enviado.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "Não foi possível contactar o AskAnina. Os compromissos recebidos antes são apagados do servidor no prazo de 25 horas.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "Não foi possível ler o calendário \"%s\". Nada é enviado até que ele possa ser lido novamente.",
+        "Last successful synchronisation: never": "Última sincronização bem-sucedida: nunca",
+        "Last successful synchronisation: %s": "Última sincronização bem-sucedida: %s",
+        "Appointments skipped at the last synchronisation: %s": "Compromissos ignorados na última sincronização: %s",
+        "Saved.": "Salvo."
+    },
+    "pluralForm": "nplurals=2; plural=(n != 1);"
+}

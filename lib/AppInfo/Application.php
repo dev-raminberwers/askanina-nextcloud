@@ -2,7 +2,7 @@
 
 /*
  * SPDX-FileCopyrightText: Ramin Berwers
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 declare(strict_types=1);
@@ -17,7 +17,12 @@ use OCP\AppFramework\Bootstrap\IBootstrap;
 use OCP\AppFramework\Bootstrap\IRegistrationContext;
 use OCP\Security\CSP\AddContentSecurityPolicyEvent;
 
-/** AskAnina in Nextcloud: a frame around the AskAnina web app (README.md). */
+/**
+ * AskAnina in Nextcloud: a frame around the AskAnina web app (README.md), plus the open layer's own
+ * calendar reading (owner's plan 2026-12-21, "AskAnina as a native Nextcloud app"). The personal
+ * settings page (Settings\CalendarChoice) is registered in appinfo/info.xml, not here: Nextcloud has
+ * no IRegistrationContext method for it.
+ */
 class Application extends App implements IBootstrap {
     public const APP_ID = 'askanina';
 

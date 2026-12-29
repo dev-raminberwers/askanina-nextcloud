@@ -1,0 +1,17 @@
+{
+    "translations": {
+        "AskAnina Today": "AskAnina 今日",
+        "AskAnina: which calendars": "AskAnina: 使用するカレンダー",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "ここでチェックしたカレンダーが Nextcloud 内の AskAnina に表示されます。読み込むのはお使いのブラウザーで、予定のタイトルは AskAnina のサーバーに送信されません（ご自身で送ることを選んだ場合を除きます）。出発時刻の計算のために、自宅の住所と予定の場所・時刻が送信されます。",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "下のチェックを入れると、今後14日間の場所のある予定について、開始・終了・場所が、識別できないように加工した ID と共に AskAnina に送られ、出発時刻をお知らせできます。タイトル、参加者、メモは送信されません。",
+        "Send my appointments to AskAnina": "予定を AskAnina に送信する",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "まだ連携されていません: 上のメニューから AskAnina を開いてログインしてください。それまでは何も送信されません。",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "AskAnina に接続できませんでした。以前に受け取った予定は25時間以内にサーバーから削除されます。",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "カレンダー「%s」を読み込めませんでした。再び読み込めるまで何も送信されません。",
+        "Last successful synchronisation: never": "最後に成功した同期: なし",
+        "Last successful synchronisation: %s": "最後に成功した同期: %s",
+        "Appointments skipped at the last synchronisation: %s": "前回の同期でスキップした予定: %s",
+        "Saved.": "保存しました。"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

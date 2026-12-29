@@ -2,7 +2,7 @@
 
 /*
  * SPDX-FileCopyrightText: Ramin Berwers
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 declare(strict_types=1);
@@ -21,7 +21,8 @@ use OCP\Util;
 /**
  * "AskAnina Today" on Nextcloud's Dashboard: the AskAnina web app's own Today page (#/widget/today) in a
  * small frame. The appointments are sealed end to end with keys only the user's browsers and phones
- * hold, so this server never reads or draws them; the frame shows them in the browser.
+ * hold, so this server never reads or draws them; the frame shows them in the browser. Pure display
+ * (owner's plan 2026-12-21, point 4): no part of the calendar reading lives here.
  */
 class TodayWidget implements IWidget, IIconWidget {
     public function __construct(private IL10N $l10n, private IURLGenerator $urls, private AppUrl $appUrl, private IInitialState $state) {

@@ -1,0 +1,17 @@
+{
+    "translations": {
+        "AskAnina Today": "AskAnina Dzisiaj",
+        "AskAnina: which calendars": "AskAnina: które kalendarze",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "Zaznaczone tutaj kalendarze są widoczne w AskAnina w Nextcloud. Odczytuje je Twoja przeglądarka; tytuły terminów nie są wysyłane na serwer AskAnina, chyba że sam zdecydujesz się jeden wysłać. Do obliczenia godzin wyjścia wysyłany jest Twój adres domowy oraz miejsca i godziny Twoich terminów.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "Po włączeniu pola poniżej AskAnina otrzymuje też początek, koniec i miejsce każdego terminu z miejscem w ciągu najbliższych 14 dni, z nierozpoznawalnym identyfikatorem, aby powiedzieć Ci, kiedy wyjść. Tytuły, uczestnicy i notatki nie są wysyłane.",
+        "Send my appointments to AskAnina": "Wysyłaj moje terminy do AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "Jeszcze nie połączono: otwórz AskAnina w menu powyżej i zaloguj się. Do tego czasu nic nie jest wysyłane.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "Nie udało się połączyć z AskAnina. Terminy otrzymane wcześniej są usuwane z serwera w ciągu 25 godzin.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "Nie udało się odczytać kalendarza \"%s\". Nic nie zostanie wysłane, dopóki nie będzie można go znów odczytać.",
+        "Last successful synchronisation: never": "Ostatnia udana synchronizacja: nigdy",
+        "Last successful synchronisation: %s": "Ostatnia udana synchronizacja: %s",
+        "Appointments skipped at the last synchronisation: %s": "Terminy pominięte przy ostatniej synchronizacji: %s",
+        "Saved.": "Zapisano."
+    },
+    "pluralForm": "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+}

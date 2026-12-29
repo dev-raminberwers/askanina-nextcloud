@@ -1,6 +1,6 @@
 /*
  * SPDX-FileCopyrightText: Ramin Berwers
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 /**
  * "AskAnina Today" on Nextcloud's Dashboard (lib/Dashboard/TodayWidget.php): the AskAnina web app's

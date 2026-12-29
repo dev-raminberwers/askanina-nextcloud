@@ -1,1 +1,17 @@
-{ "translations": { "AskAnina Today": "AskAnina Aujourd'hui" }, "pluralForm": "nplurals=2; plural=(n > 1);" }
+{
+    "translations": {
+        "AskAnina Today": "AskAnina Aujourd’hui",
+        "AskAnina: which calendars": "AskAnina : quels agendas",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "Les agendas cochés ici s’affichent dans AskAnina à l’intérieur de Nextcloud. Votre navigateur les lit ; les titres de vos rendez-vous ne sont pas envoyés au serveur AskAnina, sauf si vous choisissez d’en envoyer un vous-même. Pour les heures de départ, votre adresse personnelle ainsi que les lieux et les heures de vos rendez-vous sont envoyés.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "Si la case ci-dessous est cochée, AskAnina reçoit aussi le début, la fin et le lieu de chaque rendez-vous ayant un lieu dans les 14 prochains jours, avec un identifiant brouillé, pour vous dire quand partir. Les titres, participants et notes ne sont pas envoyés.",
+        "Send my appointments to AskAnina": "Envoyer mes rendez-vous à AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "Pas encore relié : ouvrez AskAnina dans le menu ci-dessus et connectez-vous. Rien n’est envoyé avant cela.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "AskAnina est injoignable. Les rendez-vous reçus auparavant sont supprimés de son serveur dans les 25 heures.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "Impossible de lire l’agenda « %s ». Rien n’est envoyé tant qu’il n’est pas à nouveau lisible.",
+        "Last successful synchronisation: never": "Dernière synchronisation réussie : jamais",
+        "Last successful synchronisation: %s": "Dernière synchronisation réussie : %s",
+        "Appointments skipped at the last synchronisation: %s": "Rendez-vous ignorés lors de la dernière synchronisation : %s",
+        "Saved.": "Enregistré."
+    },
+    "pluralForm": "nplurals=2; plural=(n > 1);"
+}

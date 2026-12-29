@@ -1,1 +1,17 @@
-{ "translations": { "AskAnina Today": "AskAnina Vandaag" }, "pluralForm": "nplurals=2; plural=(n != 1);" }
+{
+    "translations": {
+        "AskAnina Today": "AskAnina Vandaag",
+        "AskAnina: which calendars": "AskAnina: welke agenda’s",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "De agenda’s die je hier aanvinkt zie je in AskAnina binnen Nextcloud. Je browser leest ze; de titels van je afspraken gaan niet naar de AskAnina-server, tenzij je er zelf een stuurt. Voor vertrektijden worden je thuisadres en de plaatsen en tijden van je afspraken verstuurd.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "Met het vinkje hieronder aan krijgt AskAnina ook het begin, einde en de plaats van elke afspraak met een plaats in de komende 14 dagen, met een onherkenbaar gemaakte ID, zodat het je kan laten weten wanneer je moet vertrekken. Titels, deelnemers en notities worden niet verstuurd.",
+        "Send my appointments to AskAnina": "Stuur mijn afspraken naar AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "Nog niet gekoppeld: open AskAnina in het menu hierboven en log in. Tot die tijd wordt er niets verstuurd.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "AskAnina was niet bereikbaar. Afspraken die het eerder ontving, worden binnen 25 uur van de server gewist.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "De agenda \"%s\" kon niet worden gelezen. Er wordt niets verstuurd tot hij weer te lezen is.",
+        "Last successful synchronisation: never": "Laatste geslaagde synchronisatie: nooit",
+        "Last successful synchronisation: %s": "Laatste geslaagde synchronisatie: %s",
+        "Appointments skipped at the last synchronisation: %s": "Overgeslagen afspraken bij de laatste synchronisatie: %s",
+        "Saved.": "Opgeslagen."
+    },
+    "pluralForm": "nplurals=2; plural=(n != 1);"
+}

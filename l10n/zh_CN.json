@@ -1,0 +1,17 @@
+{
+    "translations": {
+        "AskAnina Today": "AskAnina 今天",
+        "AskAnina: which calendars": "AskAnina：使用哪些日历",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "在此勾选的日历会显示在 Nextcloud 内的 AskAnina 中。由你的浏览器读取；日程标题不会发送到 AskAnina 服务器，除非你自己选择发送。为计算出发时间，会发送你的家庭住址以及日程的地点和时间。",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "勾选下方选项后，AskAnina 还会获取未来 14 天内每个带地点日程的开始、结束和地点（附带打乱的 ID），以便告诉你何时出发。标题、参与者和备注不会发送。",
+        "Send my appointments to AskAnina": "将我的日程发送给 AskAnina",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "尚未关联：请在上方菜单中打开 AskAnina 并登录。在此之前不会发送任何内容。",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "无法连接 AskAnina。它先前收到的日程会在 25 小时内从其服务器删除。",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "无法读取日历“%s”。在能再次读取之前不会发送任何内容。",
+        "Last successful synchronisation: never": "上次成功同步：从未",
+        "Last successful synchronisation: %s": "上次成功同步：%s",
+        "Appointments skipped at the last synchronisation: %s": "上次同步时跳过的日程：%s",
+        "Saved.": "已保存。"
+    },
+    "pluralForm": "nplurals=1; plural=0;"
+}

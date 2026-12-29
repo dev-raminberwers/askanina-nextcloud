@@ -1,0 +1,17 @@
+{
+    "translations": {
+        "AskAnina Today": "AskAnina Bugün",
+        "AskAnina: which calendars": "AskAnina: hangi takvimler",
+        "The calendars you tick here are shown in AskAnina inside Nextcloud. Your browser reads them; appointment titles are not sent to the AskAnina server, unless you choose to send one yourself. For leave times, your home address and the places and times of your appointments are sent.": "Burada işaretlediğiniz takvimler Nextcloud içindeki AskAnina’da gösterilir. Onları tarayıcınız okur; siz kendiniz birini göndermeyi seçmedikçe randevu başlıkları AskAnina sunucusuna gönderilmez. Çıkış saatleri için ev adresiniz ile randevularınızın yerleri ve saatleri gönderilir.",
+        "With the box below on, AskAnina also gets the start, end and location of each appointment with a location in the next 14 days, with a hashed ID, so it can tell you when to leave. Titles, attendees and notes are not sent.": "Aşağıdaki kutu işaretliyken AskAnina, önümüzdeki 14 gün içinde yeri olan her randevunun başlangıcını, bitişini ve yerini de karıştırılmış bir kimlikle alır; böylece ne zaman çıkmanız gerektiğini söyleyebilir. Başlıklar, katılımcılar ve notlar gönderilmez.",
+        "Send my appointments to AskAnina": "Randevularımı AskAnina’ya gönder",
+        "Not linked yet: open AskAnina in the menu above and sign in. Nothing is sent until then.": "Henüz bağlanmadı: yukarıdaki menüden AskAnina’yı açıp oturum açın. O zamana kadar hiçbir şey gönderilmez.",
+        "AskAnina could not be reached. Appointments it received earlier are deleted from its server within 25 hours.": "AskAnina’ya ulaşılamadı. Daha önce aldığı randevular 25 saat içinde sunucusundan silinir.",
+        "Could not read the calendar \"%s\". Nothing is sent until it can be read again.": "\"%s\" takvimi okunamadı. Yeniden okunana kadar hiçbir şey gönderilmez.",
+        "Last successful synchronisation: never": "Son başarılı eşitleme: hiç",
+        "Last successful synchronisation: %s": "Son başarılı eşitleme: %s",
+        "Appointments skipped at the last synchronisation: %s": "Son eşitlemede atlanan randevular: %s",
+        "Saved.": "Kaydedildi."
+    },
+    "pluralForm": "nplurals=2; plural=(n != 1);"
+}
